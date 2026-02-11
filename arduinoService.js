@@ -3,7 +3,7 @@ const { SerialPort } = require('serialport');
 const { ReadlineParser } = require('@serialport/parser-readline');
 
 // CONFIGURATION
-const ARDUINO_PORT = '/dev/tty.usbmodem11301'; // CHECK THIS!
+const ARDUINO_PORT = '/dev/tty.usbmodem11201'; // CHECK THIS!
 const BAUD_RATE = 9600;
 
 let port = null;
